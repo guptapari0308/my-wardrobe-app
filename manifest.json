@@ -1,0 +1,15 @@
+{
+  "name": "My Wardrobe",
+  "short_name": "Wardrobe",
+  "start_url": "/my-wardrobe-app/",
+  "display": "standalone",
+  "background_color": "#f4f4f6",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
